@@ -1,0 +1,310 @@
+
+/* =====================================================
+   ROBLOX GAME SHOP — HOMEPAGE CSS
+   Desktop and tablet styles
+   Mobile styling is handled by mobile.css
+   ===================================================== */
+
+
+/* 1. HOMEPAGE SECTIONS
+===================================================== */
+
+section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 30px;
+}
+
+.sectionTitle {
+    margin-bottom: 50px;
+    color: #00e5ff;
+    font-size: 42px;
+    text-align: center;
+}
+
+
+/* 2. HOMEPAGE NAVIGATION
+===================================================== */
+
+.topNav {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 72px;
+    margin: 0;
+    padding: 12px 20px;
+
+    background: #1e293b;
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .25);
+}
+
+.topNav .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    max-width: calc(100% - 180px);
+    margin: 0;
+    padding: 0;
+
+    color: #00e5ff;
+    font-size: 28px;
+    text-align: center;
+}
+
+.topNav .chatBtn {
+    position: absolute;
+    left: calc(50% + 180px);
+
+    margin: 0;
+    padding: 10px 20px;
+
+    background: #00e5ff;
+    color: #0f172a;
+    border-radius: 10px;
+
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.topNav .chatBtn:hover {
+    background: gold;
+}
+
+
+/* 3. HERO SECTION
+===================================================== */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.heroLeft {
+    flex: 1;
+    min-width: 0;
+}
+
+.heroLeft h1 {
+    margin: 0 0 20px;
+    font-size: 58px;
+    line-height: 1.2;
+}
+
+.heroLeft p {
+    color: #cbd5e1;
+    font-size: 22px;
+    line-height: 1.7;
+}
+
+.heroRight {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 90%;
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 20px;
+
+    background: #334155;
+    border-radius: 24px;
+}
+
+.heroRight img {
+    display: block;
+    width: 100%;
+    max-width: 860px;
+    height: auto;
+
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+
+/* 4. HOMEPAGE GAME GRID
+===================================================== */
+
+.gamesGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 320px));
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+
+    width: 100%;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0;
+}
+
+.gameCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    max-width: 320px;
+    min-width: 0;
+    min-height: 320px;
+    margin: 0;
+    padding: 20px;
+
+    background: #334155;
+    border-radius: 20px;
+    overflow: hidden;
+
+    text-align: center;
+    transition: transform .3s;
+}
+
+.gameCard:hover {
+    transform: translateY(-6px);
+}
+
+.gameCard img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    max-width: 100%;
+    margin: 25px auto 15px;
+
+    object-fit: contain;
+}
+
+.gameCard h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 48px;
+    margin: 10px 0;
+
+    color: #fff;
+    font-size: 20px;
+}
+
+.gameCard .content {
+    width: 100%;
+    padding: 25px;
+
+    background: #fff;
+    color: #000;
+}
+
+.gameCard a {
+    display: block;
+    width: 100%;
+    margin-top: auto;
+
+    text-decoration: none;
+}
+
+.gameCard button {
+    width: 90%;
+    max-width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+
+    background: #00e5ff;
+    color: #0f172a;
+    border: 0;
+    border-radius: 12px;
+
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.gameCard button:hover {
+    background: gold;
+}
+
+
+/* 5. FEATURES / WHY CHOOSE US
+===================================================== */
+
+.features,
+.whySection {
+    width: 100%;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 30px;
+
+    text-align: center;
+}
+
+.features > h1,
+.whySection > h1 {
+    margin-bottom: 40px;
+    color: #00e5ff;
+}
+
+.featureGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.featureCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 180px;
+    padding: 30px 20px;
+
+    background: #1e293b;
+    border-radius: 18px;
+
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+
+/* 6. TABLET LAYOUT
+===================================================== */
+
+@media screen and (min-width: 769px) and (max-width: 1000px) {
+
+    .gamesGrid {
+        grid-template-columns: repeat(2, minmax(0, 300px));
+        max-width: 660px;
+        gap: 20px;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .heroLeft h1 {
+        font-size: 44px;
+    }
+
+    .heroRight {
+        max-width: 800px;
+    }
+
+    .featureGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

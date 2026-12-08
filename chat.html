@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chat with Seller</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chat.css">
+</head>
+
+<body>
+
+<a href="index.html" class="backButton">
+    ← Back to Shop
+</a>
+
+
+<h1>💬 Chat with Seller</h1>
+
+
+<!-- ORDER INFORMATION -->
+
+<div
+    id="orderInfo"
+    style="display:none;"
+>
+
+    <h2>📦 Order Chat</h2>
+
+    <p id="orderDetails"></p>
+
+</div>
+
+
+<!-- USERNAME BOX -->
+
+<div id="usernameBox">
+
+    <h2>👤 Enter Your Roblox Username</h2>
+
+    <p>
+        Please enter your Roblox username before chatting.
+    </p>
+
+    <input
+        type="text"
+        id="usernameInput"
+        placeholder="Roblox username..."
+        maxlength="30"
+    >
+
+    <br><br>
+
+    <button id="saveNameButton">
+        Start Chat
+    </button>
+
+</div>
+
+
+<!-- CHAT BOX -->
+
+<div
+    id="chatBox"
+    style="display:none;"
+>
+
+    <div class="chatHeader">
+
+        <h3 id="chatUsername"></h3>
+
+        <button id="changeUsernameButton">
+            ✏ Change Username
+        </button>
+
+    </div>
+
+
+    <div id="messages">
+    </div>
+
+
+    <div class="bottomBar">
+
+        <input
+            type="text"
+            id="messageInput"
+            placeholder="Type your message..."
+        >
+
+        <button id="sendButton">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+
+<script
+    type="module"
+    src="chat.js"
+></script>
+
+</body>
+
+</html>

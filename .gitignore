@@ -1,0 +1,8 @@
+.vercel
+.env*
+images/Git-2.56.0.2-64-bit.exe
+.env
+.env.*
+!.env.example
+.vercel
+node_modules
