@@ -1,265 +1,65 @@
-/* =================================================
-   ROBLOX GAME SHOP — MOBILE ONLY
-   Does not change desktop styling.
-   ================================================= */
+/* =========================================
+   SPIDERMAN BOY — MOBILE AVATAR FIX
+   Desktop appearance remains unchanged.
+========================================= */
 
-@media screen and (max-width: 768px),
-       screen and (max-device-width: 768px),
-       screen and (hover: none) and (pointer: coarse) {
+@media screen and (max-width: 768px) {
 
-    *,
-    *::before,
-    *::after {
-        box-sizing: border-box !important;
-        min-width: 0;
-    }
-
-    html,
-    body {
-        width: 100% !important;
-        max-width: 100% !important;
-        min-width: 0 !important;
-        margin: 0 !important;
-        overflow-x: hidden !important;
-    }
-
-    body {
-        font-size: 16px !important;
-    }
-
-    /* Smaller game headings */
-    body > h1,
-    .sectionTitle,
-    .gamesSection h1,
-    .whySection h1,
-    .helpSection h1 {
-        width: calc(100% - 24px) !important;
-        max-width: 100% !important;
-        margin: 22px auto !important;
-        font-size: clamp(25px, 6vw, 34px) !important;
-        line-height: 1.2 !important;
-        overflow-wrap: anywhere !important;
-    }
-
-    /* Product container */
-    #productsContainer,
-    .productsGrid,
-    #ordersContainer {
-        display: grid !important;
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        width: calc(100% - 20px) !important;
-        max-width: calc(100% - 20px) !important;
-        min-width: 0 !important;
-        margin: 16px auto !important;
-        padding: 10px !important;
-        gap: 10px !important;
-        overflow: hidden !important;
-    }
-
-    /* Product cards */
-    .productCard,
-    .product-card,
-    #productsContainer > *,
-    .productsGrid > *,
-    #ordersContainer > * {
-        width: 100% !important;
-        max-width: 100% !important;
-        min-width: 0 !important;
-        min-height: 0 !important;
-        height: auto !important;
-        margin: 0 !important;
-        overflow: hidden !important;
-    }
-
-    /* Smaller product images */
-    .productCard img,
-    .product-card img,
-    #productsContainer > * img,
-    .productsGrid > * img,
-    #ordersContainer > * img {
-        display: block !important;
-        width: 100% !important;
-        max-width: 100% !important;
-        height: 120px !important;
-        max-height: 120px !important;
-        margin: 0 auto !important;
-        object-fit: contain !important;
-    }
-
-    .productCard h2,
-    .product-card h2,
-    #productsContainer > * h2,
-    .productsGrid > * h2 {
-        margin: 8px 5px !important;
-        font-size: clamp(13px, 3.7vw, 17px) !important;
-        line-height: 1.25 !important;
-        overflow-wrap: anywhere !important;
-    }
-
-    .productCard p,
-    .product-card p,
-    #productsContainer > * p,
-    .productsGrid > * p {
-        margin: 4px 5px !important;
-        font-size: 12px !important;
-        overflow-wrap: anywhere !important;
-    }
-
-    .productCard button,
-    .product-card button,
-    #productsContainer > * button,
-    .productsGrid > * button {
-        width: calc(100% - 12px) !important;
-        max-width: calc(100% - 12px) !important;
-        margin: 8px 6px !important;
-        padding: 8px 4px !important;
-        font-size: 12px !important;
-        white-space: normal !important;
-    }
-
-    /* Homepage banner */
-    .heroRight {
-        width: calc(100% - 24px) !important;
-        max-width: 100% !important;
-        margin: 12px auto !important;
-        padding: 10px !important;
-        overflow: hidden !important;
-    }
-
-    .heroRight img {
-        display: block !important;
-        width: 100% !important;
-        max-width: 100% !important;
-        height: auto !important;
-        max-height: 210px !important;
-        margin: auto !important;
-        object-fit: contain !important;
-    }
-
-    /* Homepage navigation */
-    .topNav {
+    .hero,
+    .about {
         display: flex !important;
-        position: relative !important;
-        justify-content: space-between !important;
+        flex-direction: column !important;
         align-items: center !important;
         width: 100% !important;
         max-width: 100% !important;
-        min-width: 0 !important;
-        gap: 8px !important;
-        padding: 10px 12px !important;
+        height: auto !important;
+        min-height: 0 !important;
+        overflow: visible !important;
     }
 
-    .topNav .logo {
-        position: static !important;
-        left: auto !important;
-        transform: none !important;
-        flex: 1 1 0 !important;
-        width: auto !important;
-        max-width: 100% !important;
-        min-width: 0 !important;
-        margin: 0 !important;
-        font-size: clamp(16px, 4.5vw, 22px) !important;
-        line-height: 1.2 !important;
-        overflow-wrap: anywhere !important;
-    }
+    .hero .hero-image,
+    .about .hero-image {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
 
-    .topNav .chatBtn {
-        position: static !important;
-        left: auto !important;
-        flex: 0 1 auto !important;
-        max-width: 38% !important;
-        padding: 8px !important;
-        font-size: 12px !important;
-        text-align: center !important;
-    }
+        position: relative !important;
 
-    /* Homepage game cards */
-    .gamesSection,
-    .whySection,
-    .helpSection,
-    .featureGrid,
-    footer {
-        width: 100% !important;
-        max-width: 100% !important;
-        min-width: 0 !important;
-    }
+        flex: 0 0 auto !important;
 
-    .gamesGrid {
-        display: grid !important;
-        grid-template-columns: minmax(0, 1fr) !important;
-        width: calc(100% - 24px) !important;
-        max-width: 380px !important;
-        margin: 20px auto !important;
+        width: min(82vw, 280px) !important;
+        max-width: calc(100% - 32px) !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+
+        margin: 25px auto !important;
         padding: 0 !important;
-        gap: 14px !important;
+
+        overflow: visible !important;
     }
 
-    .gameCard {
+    .hero .hero-image img,
+    .about .hero-image img {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+        max-height: none !important;
+
+        object-fit: contain !important;
+        margin: 0 auto !important;
+    }
+
+    .hero-content,
+    .about-content {
         width: 100% !important;
         max-width: 100% !important;
         min-width: 0 !important;
-        margin: 0 !important;
-    }
-
-    .featureGrid {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        gap: 10px !important;
-        padding: 0 10px !important;
-    }
-
-    /* Other content must stay inside the phone */
-    img,
-    video,
-    iframe,
-    canvas,
-    table,
-    pre {
-        max-width: 100% !important;
-    }
-
-    #usernameBox,
-    #chatBox,
-    #chatArea,
-    #customerList,
-    .checkoutContainer,
-    .paymentContainer,
-    .checkoutBox,
-    .paymentBox {
-        width: calc(100% - 24px) !important;
-        max-width: 560px !important;
-        min-width: 0 !important;
-        margin-left: auto !important;
-        margin-right: auto !important;
-    }
-}
-
-/* Smaller phones */
-@media screen and (max-width: 380px),
-       screen and (max-device-width: 380px) {
-
-    #productsContainer,
-    .productsGrid,
-    #ordersContainer {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        gap: 8px !important;
-        padding: 8px !important;
-    }
-
-    .productCard img,
-    .product-card img,
-    #productsContainer > * img,
-    .productsGrid > * img {
-        height: 105px !important;
-        max-height: 105px !important;
-    }
-
-    .topNav .logo {
-        font-size: 15px !important;
-    }
-
-    .topNav .chatBtn {
-        max-width: 40% !important;
-        padding: 7px !important;
-        font-size: 11px !important;
     }
 }
