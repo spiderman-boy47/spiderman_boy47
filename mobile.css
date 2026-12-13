@@ -4,10 +4,12 @@
    Desktop appearance remains unchanged.
 ========================================= */
 
-@media screen and (max-width: 768px) {
-
-    .hero,
-    .about {
+@media screen and (max-width: 768px) {    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden !important;
+    }
         display: flex !important;
         flex-direction: column !important;
         align-items: center !important;
