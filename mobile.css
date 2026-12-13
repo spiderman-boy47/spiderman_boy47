@@ -1,3 +1,4 @@
+
 /* =========================================
    SPIDERMAN BOY — MOBILE AVATAR FIX
    Desktop appearance remains unchanged.
@@ -22,21 +23,15 @@
         display: block !important;
         visibility: visible !important;
         opacity: 1 !important;
-
         position: relative !important;
-
         flex: 0 0 auto !important;
-
         width: min(82vw, 280px) !important;
         max-width: calc(100% - 32px) !important;
-
         height: auto !important;
         min-height: 0 !important;
         max-height: none !important;
-
         margin: 25px auto !important;
         padding: 0 !important;
-
         overflow: visible !important;
     }
 
@@ -45,13 +40,10 @@
         display: block !important;
         visibility: visible !important;
         opacity: 1 !important;
-
         width: 100% !important;
         max-width: 100% !important;
-
         height: auto !important;
         max-height: none !important;
-
         object-fit: contain !important;
         margin: 0 auto !important;
     }
